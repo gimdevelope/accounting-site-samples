@@ -324,3 +324,6 @@ form .btn{width:100%}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+/* IRS disaster deadline widget */
+.deadlines .dd-box{max-width:720px;background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:6px}
